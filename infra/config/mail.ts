@@ -31,8 +31,9 @@ export interface MailConfig {
 export const mailConfig: MailConfig = {
   verification: [
     'zoho-verification=zb97858742.zmverify.zoho.jp',
-    // Google Search Console のドメインの所有確認（docs/operations.md 5 章）
+    // Google Search Console のドメインの所有確認（docs/operations.md 5 章）。値は Google アカウントごとに違う
     'google-site-verification=ENhx0z37DJ0muI6fkS_8xCXGXQ5Uj6cEmGTXkSS9-18',
+    'google-site-verification=9gguSM5j_2hNsFNP_Xxzau_SdMI1TOpO8wG5HRQNeXI',
   ],
   mx: [
     { priority: 10, hostName: 'mx.zoho.jp' },

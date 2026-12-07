@@ -29,7 +29,7 @@ Partner Center の登録を待たずに、サイトを先に公開する（D-056
    1. [x] リポジトリを Public にし、外部からの PR のワークフローに承認を必要とする設定にする。`main` のルールと environment の制限が効いていることを確かめる（無料のプランでは、非公開のリポジトリでは効かないため、公開してから効く）
    2. [x] 手順6 の 2（Variables。`PUBLIC_CF_ANALYTICS_TOKEN` も登録する）→ 5（初回のデプロイ）（2026-10-29。1 回目は OIDC の信頼条件の不一致で失敗 → #49 と `cdk deploy HigumaLabGithubOidc` で解消）
    3. [x] 手順7 の確認：ステータス・リダイレクト（www・末尾のスラッシュ・http）・ヘッダー・404・CSP・アクセス解析の読み込みは Claude Code が確認済み（2026-10-29）。`info@`・`support@` の送受信と Android の Chrome での表示はオーナーが確認（2026-10-29）。iPhone の Safari は端末がないため未確認
-   4. Search Console に登録し、サイトマップを送る（TXT は `HigumaLabDns` で反映済み。サイトマップは `https://higuma-lab.jp/sitemap-index.xml` と URL を全部入れる）
+   4. Search Console に登録し、サイトマップを送る（登録するアカウントの TXT を `infra/config/mail.ts` に追加済み。マージの後に `HigumaLabDns` をデプロイしてから「確認」を押す。サイトマップは `https://higuma-lab.jp/sitemap-index.xml` と URL を全部入れる）
    5. [x] SNS のプロフィールにサイトの URL を入れ、1 回目の告知（サイトの公開、できること、モニター募集、構築記録の記事）（2026-10-29）
 6. **公開の後**
    - [x] Claude Code：GitHub のリンクを `src/config/social.ts` と Works に入れる、手順書の Actions の設定の画面の名前を直す（2026-10-29）。Works から構築記録の記事へのリンクは #46 で済み
