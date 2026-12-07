@@ -29,7 +29,7 @@ Partner Center の登録を待たずに、サイトを先に公開する（D-056
    1. [x] リポジトリを Public にし、外部からの PR のワークフローに承認を必要とする設定にする。`main` のルールと environment の制限が効いていることを確かめる（無料のプランでは、非公開のリポジトリでは効かないため、公開してから効く）
    2. [x] 手順6 の 2（Variables。`PUBLIC_CF_ANALYTICS_TOKEN` も登録する）→ 5（初回のデプロイ）（2026-10-29。1 回目は OIDC の信頼条件の不一致で失敗 → #49 と `cdk deploy HigumaLabGithubOidc` で解消）
    3. [x] 手順7 の確認：ステータス・リダイレクト（www・末尾のスラッシュ・http）・ヘッダー・404・CSP・アクセス解析の読み込みは Claude Code が確認済み（2026-10-29）。`info@`・`support@` の送受信と Android の Chrome での表示はオーナーが確認（2026-10-29）。iPhone の Safari は端末がないため未確認
-   4. [x] Search Console に登録し、サイトマップを送る（2026-12-07。#63。ドメインのプロパティ。サイトマップは `https://higuma-lab.jp/sitemap-index.xml` と URL を全部入れる）。`infra/config/mail.ts` には、登録に使わなかったアカウントの以前の値（`ENhx0z37...`）も残っている。消すなら、そのアカウントの Search Console からプロパティを削除してから値を外し、`HigumaLabDns` をデプロイする
+   4. [x] Search Console に登録し、サイトマップを送る（2026-12-07。#63。ドメインのプロパティ。サイトマップは `https://higuma-lab.jp/sitemap-index.xml` と URL を全部入れる）。`infra/config/mail.ts` には、登録に使わなかったアカウントの以前の値（`ENhx0z37...`）も残している（2026-12-07、オーナーが残すと決めた）。消すことにしたら、そのアカウントの Search Console からプロパティを削除してから値を外し、`HigumaLabDns` をデプロイする
    5. [x] SNS のプロフィールにサイトの URL を入れ、1 回目の告知（サイトの公開、できること、モニター募集、構築記録の記事）（2026-10-29）
 6. **公開の後**
    - [x] Claude Code：GitHub のリンクを `src/config/social.ts` と Works に入れる、手順書の Actions の設定の画面の名前を直す（2026-10-29）。Works から構築記録の記事へのリンクは #46 で済み
