@@ -40,7 +40,7 @@ Depending on your Windows settings, Windows may send crash and diagnostic data t
 
 If you email us, we use your email address and what you send only to reply to you, and we delete it when it is no longer needed.
 
-## Children
+## Children's privacy
 
 The app does not collect personal information from anyone, including children.
 
