@@ -5,10 +5,10 @@ doc: privacy
 lang: en
 title: Privacy Policy
 description: Privacy policy of NoteFlip, a score PDF viewer for Windows. The app does not collect, send or share any personal information.
-updatedAt: 2026-10-21
+updatedAt: 2026-12-08
 ---
 
-This policy explains how NoteFlip (the "app"), published by HIGUMA LAB, handles your information.
+This policy explains how NoteFlip (the "app"), published by HIGUMA LAB, handles your information. The app's name in the Microsoft Store is "NoteFlip Score Viewer" (in the app itself and on the Start menu, it is shown as "NoteFlip").
 
 ## Summary
 
