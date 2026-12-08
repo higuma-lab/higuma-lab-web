@@ -7,6 +7,8 @@ title: サポート
 description: NoteFlip（Windows 向け楽譜 PDF ビューアー）のお問い合わせ先とよくある質問。
 ---
 
+NoteFlip の Microsoft Store での名前は「NoteFlip Score Viewer」です（アプリの画面とスタート メニューでは「NoteFlip」と表示されます）。
+
 ## お問い合わせ
 
 メール: [support@higuma-lab.jp](mailto:support@higuma-lab.jp)
