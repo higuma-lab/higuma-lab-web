@@ -1,9 +1,8 @@
 ---
-# TODO: 公開予定時期・ストアの URL・スクリーンショットが決まったら追記する（decisions.md の TODO）
 title: NoteFlip
 kind: own-product
 summary: Windows 11 のタッチスクリーン付きノート PC で使う、楽譜 PDF ビューアー。ペンで書き込み、フットペダルで譜めくりできます。
-status: upcoming
+status: released
 tech:
   - C#
   - .NET 10
@@ -13,6 +12,9 @@ tech:
   - MSIX
 featured: true
 publishedAt: 2026-10-08
+links:
+  - label: Microsoft Store で見る
+    url: https://apps.microsoft.com/detail/9MV8D2QMNC45
 ---
 
 ## 課題
@@ -32,7 +34,7 @@ publishedAt: 2026-10-08
 
 UI フレームワークは、実際に試作して比べてから決めました。WPF と UWP で最小の試作を作り、書き味と「指で譜面を押さえたまま、ペンで書く」操作を実機で確かめました。今回の試作では、WPF でこの操作を実現するには入力の仕組みの変更と書き込み処理の自作が必要だった一方、UWP では標準の仕組みのまま成り立ったため、UWP（.NET 10）を採用しています。
 
-アプリは画面に依存しない部分（書き込みのデータ、保存、PDF の入出力、ライブラリ）と画面の部分に分け、前者は自動テストで確認しています。配布は Microsoft Store を予定しており、Native AOT で発行した MSIX パッケージにしています。
+アプリは画面に依存しない部分（書き込みのデータ、保存、PDF の入出力、ライブラリ）と画面の部分に分け、前者は自動テストで確認しています。Microsoft Store で配布しており（ストアでの名前は「NoteFlip Score Viewer」）、Native AOT で発行した MSIX パッケージにしています。
 
 ## 工夫した点
 
