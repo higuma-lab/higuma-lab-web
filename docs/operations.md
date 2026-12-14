@@ -128,7 +128,7 @@
 | キャッチコピー・説明文・屋号・メールアドレス | `src/config/site.ts` |
 | トップの「特徴」・ご相談の流れ・FAQ | `src/data/home.ts` |
 | プロフィール（活動地域・経験年数・スキル） | `src/data/profile.ts`、`src/pages/about.astro` |
-| プライバシーポリシー | `src/content/pages/privacy.md`（制定日は `establishedAt`。変えたら `updatedAt` を変更日にする） |
+| プライバシーポリシー | `src/content/pages/privacy.md`（制定日は `establishedAt`。変えたら `updatedAt` を変更日にする）。末尾のアプリの一覧は `src/content/apps/` から作るので、アプリを足しても `privacy.md`（本文・`updatedAt`）は直さなくてよい（D-060） |
 | robots.txt（AI クローラーの許可） | `src/pages/robots.txt.ts` |
 
 - 本名・顔写真・市区町村以下の住所・勤務先名は載せない（D-009）。
