@@ -5,7 +5,7 @@ doc: privacy
 lang: en
 title: Privacy Policy
 description: Privacy policy of ChordSwap, a chord puzzle game. The Android version shows ads from Google AdMob. The Windows version does not connect to the internet.
-updatedAt: 2026-11-07
+updatedAt: 2026-12-14
 ---
 
 This policy explains how ChordSwap (the "app"), published by HIGUMA LAB, handles your information. The app comes in an Android version and a Windows version; where they differ, this policy says so.
@@ -21,7 +21,7 @@ We do not collect personal information about you through the app. It has no acco
 
 The app keeps the following in its own storage (the app's private internal storage on Android, and the app's own folder on Windows):
 
-- **Settings**: the display language, how note names are written, the volumes of music, chords and sound effects, and whether tutorials and explanations have been shown.
+- **Settings**: the display language, how note names are written, whether chord tones are shown, the volumes of music, chords and sound effects, and whether tutorials and explanations have been shown.
 - **Progress**: the stages you have cleared, and the stars and fewest moves for each stage.
 - **Daily Puzzle records**: the dates you have cleared, the difficulty level of that day's puzzle, and the stars and fewest moves for that day.
 - **Ad spacing** (Android version only): how many times you have cleared a stage or the Daily Puzzle since the last full-screen ad.
