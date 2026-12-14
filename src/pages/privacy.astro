@@ -1,17 +1,27 @@
 ---
-/** サイトのプライバシーポリシー（D-006、D-009、D-022）。本文は src/content/pages/privacy.md */
-import { getEntry, render } from 'astro:content';
+/**
+ * サイトのプライバシーポリシー（D-006、D-009、D-022）。本文は src/content/pages/privacy.md。
+ * 末尾の各アプリのポリシーの一覧は、アプリ用ページ（src/content/apps/）から作る（D-060）
+ */
+import { getCollection, getEntry, render } from 'astro:content';
 import PageHeader from '../components/layout/PageHeader.astro';
 import Section from '../components/layout/Section.astro';
 import Prose from '../components/ui/Prose.astro';
 import Todo from '../components/ui/Todo.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { appPrivacyLinks } from '../lib/apps';
 import { formatDate, isoDate } from '../lib/date';
 
 const entry = await getEntry('pages', 'privacy');
 if (!entry) throw new Error('src/content/pages/privacy.md が見つかりません');
 const { Content } = await render(entry);
 const { title, description, establishedAt, updatedAt } = entry.data;
+const appPolicies = appPrivacyLinks(await getCollection('apps'));
+if (appPolicies.length === 0) {
+  throw new Error(
+    'アプリのプライバシーポリシーがありません（本文の #app-policies へのリンクが切れます）',
+  );
+}
 ---
 
 <BaseLayout title={title} description={description}>
@@ -19,6 +29,15 @@ const { title, description, establishedAt, updatedAt } = entry.data;
   <Section narrow>
     <Prose>
       <Content />
+      <h2 id="app-policies">アプリのプライバシーポリシー</h2>
+      <p>各アプリでの情報の取り扱いは、次のページをご覧ください。</p>
+      <ul>
+        {appPolicies.map(({ name, href }) => (
+          <li>
+            <a href={href}>{name} のプライバシーポリシー</a>
+          </li>
+        ))}
+      </ul>
     </Prose>
     <dl class="dates">
       <div>
