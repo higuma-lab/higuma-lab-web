@@ -12,7 +12,7 @@ This policy explains how ChordSwap (the "app"), published by HIGUMA LAB, handles
 
 ## Summary
 
-We do not collect personal information about you through the app. It has no account, no in-app purchases and no analytics. Your progress and settings are stored only on your device.
+We do not collect personal information about you through the app, and we do not analyze how you use it. The app has no account and no in-app purchases. Your progress and settings are stored only on your device.
 
 - The **Android version** is free to play and shows ads from Google AdMob. To show ads, Google collects and uses information about your device (see "Advertising (Android version)" below).
 - The **Windows version** has no ads and does not connect to the internet.
