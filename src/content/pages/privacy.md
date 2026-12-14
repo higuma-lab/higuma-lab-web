@@ -6,7 +6,7 @@ establishedAt: 2026-10-29
 
 ひぐま開発室（HIGUMA LAB。以下「当事業者」）は、この Webサイト（higuma-lab.jp、以下「本サイト」）における個人情報とアクセス情報の取り扱いを、次のとおり定めます。
 
-当事業者のアプリでの情報の取り扱いは、各アプリのプライバシーポリシーをご覧ください（例：[NoteFlip のプライバシーポリシー](/apps/noteflip/privacy/)）。
+当事業者のアプリでの情報の取り扱いは、各アプリのプライバシーポリシーをご覧ください（[NoteFlip のプライバシーポリシー](/apps/noteflip/privacy/)、[ChordSwap のプライバシーポリシー](/apps/chordswap/privacy/)）。
 
 ## お問い合わせでいただく情報
 
