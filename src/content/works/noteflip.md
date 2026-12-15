@@ -10,6 +10,8 @@ tech:
   - DirectInk
   - Native AOT
   - MSIX
+cover: ../../assets/works/noteflip/cover.png
+coverAlt: NoteFlip の画面。ファゴットの楽譜に、ペンの線と黄色の蛍光ペンで書き込みをしている
 featured: true
 publishedAt: 2026-10-08
 links:
