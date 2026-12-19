@@ -26,7 +26,7 @@ We usually reply within a few days.
 
 Each play has 10 questions. Listen, then press the button for the interval or chord you heard. Even if you miss a question, you keep going to the 10th, and you clear the stage if you answered at least 7 correctly.
 
-You can replay the sound as many times as you like. After you answer, you can play your answer and the correct one from the same note to hear the difference.
+You can press "Listen" as many times as you like. If you miss a question, "Hear my answer" and "Hear the answer" play both from the same note so you can hear the difference.
 
 ### How are stars given?
 
@@ -34,17 +34,17 @@ Answer all 10 correctly for 3 stars, miss 1 or 2 for 2 stars, and clear with mor
 
 ### What is "Watch an ad for one more question"?
 
-It appears on the results screen only when one more correct answer would have cleared the stage. Answer one more question (taken from the answers you missed in that play) correctly, and one miss is taken back so you clear the stage. You can use it once per play. Clearing this way gives 1 star, the same as your misses would have given without the ad, so watching never costs you anything.
+It appears on the results screen only when one more correct answer would have cleared the stage. Answer one more question (taken from the answers you missed in that play) correctly, and one miss is taken back so you clear the stage. You can use it once per play. Clearing this way gives 1 star, the same as your misses would have given without the ad, so watching it never lowers your stars.
 
 - Android version: watch a short ad (a rewarded ad) to the end to try. If you close it early or the ad has not loaded, nothing happens.
-- Windows version: there are no ads, and you can try right away.
+- Windows version: there are no ads. Press "Try one more question" to try right away.
 
 ### When can I play the Daily and weak spot practice?
 
 Clear every stage in the first world, and their buttons appear on the title screen.
 
-- Daily: 10 questions a day, set by the date and chosen from what you have played so far.
-- Weak spot practice: choose intervals or chords, and the answers you get wrong most often come up more. There is no pass or fail and no stars; at the end you see how many you got right and which answers you missed.
+- Daily: 10 questions a day, set by the date and chosen from the answers and playing styles you have unlocked.
+- Practice weak spots: choose intervals or chords, and the answers you get wrong most often come up more. There is no pass or fail and no stars; at the end you see how many you got right and which answers you missed.
 
 ### How often are ads shown? (Android version)
 
@@ -52,7 +52,7 @@ Besides "one more question", a full-screen ad is shown after you clear a few tim
 
 ### How do I change the language or how note names are written?
 
-On the settings screen, you can change the language (English or Japanese), how note names and other labels are written, and the volumes. You can also watch the tutorial again.
+On the settings screen, you can change the language (English or Japanese), how note names and interval names are written, and the volumes. You can also watch the tutorial again.
 
 ### How do I change my choices about how data is used for ads? (Android version)
 

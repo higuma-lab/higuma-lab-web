@@ -5,14 +5,14 @@ doc: privacy
 lang: en
 title: Privacy Policy
 description: Privacy policy of ChordSpot, an ear training game. The Android version shows ads from Google AdMob. The Windows version does not connect to the internet.
-updatedAt: 2026-12-18
+updatedAt: 2026-12-19
 ---
 
 This policy explains how ChordSpot (the "app"), published by HIGUMA LAB, handles your information. The app comes in an Android version and a Windows version; where they differ, this policy says so.
 
 ## Summary
 
-We do not collect personal information about you through the app. It has no account, no in-app purchases and no analytics. Your progress and settings are stored only on your device.
+We do not collect personal information about you through the app, and we do not analyze how you use it. The app has no account and no in-app purchases. Your progress and settings are stored only on your device.
 
 - The **Android version** is free to play and shows ads from Google AdMob. To show ads, Google collects and uses information about your device (see "Advertising (Android version)" below).
 - The **Windows version** has no ads and does not connect to the internet.
@@ -21,7 +21,7 @@ We do not collect personal information about you through the app. It has no acco
 
 The app keeps the following in its own storage (the app's private internal storage on Android, and the app's own folder on Windows):
 
-- **Settings**: the display language, how note names and other labels are written, the volumes, and whether tutorials and explanations have been shown.
+- **Settings**: the display language, how note names and interval names are written, the volumes of music, chords and sound effects, and whether tutorials and explanations have been shown.
 - **Progress**: the stages you have cleared, and the stars and the most correct answers for each stage.
 - **Answer records**: for each interval and chord, how many times it was asked and how many times you answered it correctly (used by weak spot practice to ask the answers you miss more often).
 - **Daily records**: the dates you have cleared, and the stars and number of correct answers for that day.

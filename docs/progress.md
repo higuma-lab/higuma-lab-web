@@ -53,7 +53,7 @@ Partner Center の登録を待たずに、サイトを先に公開する（D-056
 - [x] NoteFlip のプライバシーポリシーの子どもの節の見出しを本文に合わせる（小。「お子様の個人情報」／"Children's privacy"。中身は同じなので最終更新日は変えない。2026-12-08）
 - [x] ChordSwap（Android・Windows のパズルゲーム）のプライバシーポリシーとサポート（日英）を追加（中。harmony-tile の `docs/release/store/` の `a304990` から写した。`privacy.en.md` の `description` を短くし、プライバシーポリシーの保存する設定に「構成音を表示するかどうか」を足し、概要の「利用状況の分析」の文の主語をはっきりさせて、最終更新日を 2026-12-14 にした。2026-12-14）。harmony-tile の下書きにも同じ変更を入れた（`88c5722`）
 - [x] ChordSwap（Android 版）の AdMob 用に `public/app-ads.txt` を追加（小。中身は harmony-tile の `docs/release/admob.md` の表の 1 行。2026-12-14）
-- [x] ChordSpot（Android・Windows の耳トレゲーム）のプライバシーポリシーとサポート（日英）を追加（中。harmony-ear の `docs/release/store/` の `6b73577` から写した。`privacy.en.md` の `description` だけ、サイトの上限（160 文字）に収まるように短くした。2026-12-19）。AdMob のパブリッシャー ID は ChordSwap と同じなので、`app-ads.txt` は変えない
+- [x] ChordSpot（Android・Windows の耳トレゲーム）のプライバシーポリシーとサポート（日英）を追加（中。harmony-ear の `docs/release/store/` の `6b73577` から写した。`privacy.en.md` の `description` をサイトの上限（160 文字）に収まるように短くし、content-reviewer の点検を受けて、利用状況の分析の文を ChordSwap に合わせ、保存する設定とボタンの名前などをアプリに合わせた。同じ変更を harmony-ear の下書きにも入れた。2026-12-19）。AdMob のパブリッシャー ID は ChordSwap と同じなので、`app-ads.txt` は変えない
 - [x] Works に ChordSwap を追加し、プライバシーポリシーとサポートへリンク。サイトのプライバシーポリシーのアプリの例にも並べる（中。紹介文は harmony-tile の `CLAUDE.md` と `docs/release/` から。状態は「公開予定」。公開日・ストアの URL・スクリーンショットは決まったら追記。2026-12-14）
 - [x] サイトのプライバシーポリシーのアプリの一覧を、アプリ用ページのデータから作るようにした（中、D-060。本文のアプリ名の手書きをやめ、末尾に一覧。改定日は変えない。2026-12-14）
 - [x] 対応地域・経験年数・打ち合わせの方法を反映（小、D-039）
