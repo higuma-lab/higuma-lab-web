@@ -1,5 +1,4 @@
 ---
-# TODO: スクリーンショット（cover）が決まったら入れる
 title: ChordSwap
 kind: own-product
 summary: 音のタイルを入れ替えて、各列を目標の和音にそろえるパズルゲーム。Android と Windows 向けで、和音を知らなくても遊べます。
@@ -9,6 +8,8 @@ tech:
   - GDScript
   - Google AdMob（Android 版）
   - MSIX（Windows 版）
+cover: ../../assets/works/chordswap/cover.png
+coverAlt: ChordSwap のプレイ画面。列の上に和音名（C、F、G、C）とそろえる音が並び、音名を書いた色つきのタイルを入れ替えて列をそろえる
 publishedAt: 2026-12-14
 links:
   - label: Google Play で見る
@@ -16,6 +17,8 @@ links:
   - label: Microsoft Store で見る
     url: https://apps.microsoft.com/detail/9N75W41898HS
 ---
+
+![ChordSwap の画面。左からプレイ画面、王道進行の説明が出たクリア画面、デイリーパズルのカレンダー（Android 版）](../../assets/works/chordswap/screens.png)
 
 ## 課題
 
