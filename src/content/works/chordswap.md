@@ -1,5 +1,5 @@
 ---
-# TODO: Google Play の公開後に、links に Google Play のページを足す。スクリーンショット（cover）も決まったら入れる
+# TODO: スクリーンショット（cover）が決まったら入れる
 title: ChordSwap
 kind: own-product
 summary: 音のタイルを入れ替えて、各列を目標の和音にそろえるパズルゲーム。Android と Windows 向けで、和音を知らなくても遊べます。
@@ -11,6 +11,8 @@ tech:
   - MSIX（Windows 版）
 publishedAt: 2026-12-14
 links:
+  - label: Google Play で見る
+    url: https://play.google.com/store/apps/details?id=com.higumalab.harmonytile
   - label: Microsoft Store で見る
     url: https://apps.microsoft.com/detail/9N75W41898HS
 ---
