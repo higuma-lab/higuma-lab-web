@@ -56,6 +56,7 @@ Partner Center の登録を待たずに、サイトを先に公開する（D-056
 - [x] ChordSpot（Android・Windows の耳トレゲーム）のプライバシーポリシーとサポート（日英）を追加（中。harmony-ear の `docs/release/store/` の `6b73577` から写した。`privacy.en.md` の `description` をサイトの上限（160 文字）に収まるように短くし、content-reviewer の点検を受けて、利用状況の分析の文を ChordSwap に合わせ、保存する設定とボタンの名前などをアプリに合わせた。同じ変更を harmony-ear の下書きにも入れた。2026-12-19）。AdMob のパブリッシャー ID は ChordSwap と同じなので、`app-ads.txt` は変えない
 - [x] Works に ChordSwap を追加し、プライバシーポリシーとサポートへリンク。サイトのプライバシーポリシーのアプリの例にも並べる（中。紹介文は harmony-tile の `CLAUDE.md` と `docs/release/` から。状態は「公開予定」。公開日・ストアの URL・スクリーンショットは決まったら追記。2026-12-14）
 - [x] ChordSwap の Windows 版が Microsoft Store で公開された（2026-12-17）。Works を「公開中」にし、ストアのページへのリンクを入れた（小。2026-12-19）。残りは Google Play のリンク（公開後）とスクリーンショット
+- [x] ChordSwap の Android 版が Google Play で公開された（2026-12-19 に確認）。Works に Google Play のページへのリンクを足した（小。2026-12-20）。残りはスクリーンショット
 - [x] サイトのプライバシーポリシーのアプリの一覧を、アプリ用ページのデータから作るようにした（中、D-060。本文のアプリ名の手書きをやめ、末尾に一覧。改定日は変えない。2026-12-14）
 - [x] 対応地域・経験年数・打ち合わせの方法を反映（小、D-039）
 - [x] 料金・無料相談の範囲・モニター募集を反映（中、D-040）
