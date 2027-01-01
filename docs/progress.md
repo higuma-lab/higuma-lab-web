@@ -60,6 +60,7 @@ Partner Center の登録を待たずに、サイトを先に公開する（D-056
 - [x] ChordSwap のスクリーンショットを Works に入れた（小。2026-12-20）。`cover` は盤面の部分、本文の冒頭にプレイ・クリア・デイリーパズルの 3 画面を並べた画像。元は Google Play に出している日本語の画面
 - [x] X のヘッダー画像を 5:2（3000×1200）に作り直した（小。X の表示が 3:1 から変わり、1500×500 では左右が切れるため。`scripts/sns/x-header.mjs` と `docs/content/brand/x-header-3000x1200.png`。2026-12-24）。X への設定はオーナー
 - [x] Works に ChordSpot を追加し、ストアの 2 つのページ、プライバシーポリシー、サポートへリンク（中。2027-01-01。原本は harmony-ear の `docs/release/store/works.md`。Google Play と Microsoft Store で公開されたのを確かめてから載せた。画像は ChordSwap と同じ作りで、`cover` は正解した画面の一部、本文の冒頭に 3 画面を並べた画像）
+- [x] ClefChase（Android・Windows の譜読みゲーム）のプライバシーポリシーとサポート（日英）を追加（中。原本は ClefDash リポジトリの `docs/release/store/`。文章は変えず、プライバシーポリシーの最終更新日だけを 2027-01-01 にした。アプリは未公開なので、Works にはまだ載せない）。AdMob のパブリッシャー ID は ChordSwap と同じなので、`app-ads.txt` は変えない
 - [x] サイトのプライバシーポリシーのアプリの一覧を、アプリ用ページのデータから作るようにした（中、D-060。本文のアプリ名の手書きをやめ、末尾に一覧。改定日は変えない。2026-12-14）
 - [x] 対応地域・経験年数・打ち合わせの方法を反映（小、D-039）
 - [x] 料金・無料相談の範囲・モニター募集を反映（中、D-040）
@@ -120,6 +121,7 @@ Partner Center の登録を待たずに、サイトを先に公開する（D-056
 - マスコット：`src/assets/mascot/`
 - ChordSwap のストア用ページ：`src/content/apps/chordswap/`
 - ChordSpot のストア用ページ：`src/content/apps/chordspot/`（原本は harmony-ear の `docs/release/store/`）
+- ClefChase のストア用ページ：`src/content/apps/clefchase/`（原本は ClefDash リポジトリの `docs/release/store/`）
 - NoteFlip のストア用ページ：`src/content/apps/noteflip/`（原本。更新方法は `docs/content/apps/noteflip/README.md`）
 
 ## 完了したフェーズ
