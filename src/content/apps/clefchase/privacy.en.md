@@ -5,7 +5,7 @@ doc: privacy
 lang: en
 title: Privacy Policy
 description: Privacy policy of ClefChase, a note reading game. The Android version shows ads from Google AdMob. The Windows version does not connect to the internet.
-updatedAt: 2027-01-01
+updatedAt: 2027-01-02
 ---
 
 This policy explains how ClefChase (the "app"), published by HIGUMA LAB, handles your information. The app comes in an Android version and a Windows version; where they differ, this policy says so.
@@ -21,7 +21,7 @@ We do not collect personal information about you through the app, and we do not 
 
 The app keeps the following in its own storage:
 
-- **Settings**: the course, key signature and ledger lines you chose, how note names are written, sound on or off, the display language, and the reduce motion setting
+- **Settings**: the course, key signature and ledger lines you chose, how note names are written, sound on or off, the display language, the reduce motion setting, and the shape of the answer buttons
 - **Personal bests**: your best distance for each combination of course, key signature and ledger lines
 - **Notes you often miss**: for each note, how likely you are to miss it (used to show those notes more often)
 - **How many times you have played, and whether you have seen the instructions**
